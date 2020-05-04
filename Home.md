@@ -1,7 +1,7 @@
 Welcome to the DbActivityChallenge wiki!
 
-Here is some screenshots of the design:
+Screenshots:
 
-![](https://github.com/nleinone/DbActivityChallenge/blob/master/images/Image%201.png)
-![](https://github.com/nleinone/DbActivityChallenge/blob/master/images/Logo%20(1).png)
-
+![](https://github.com/nleinone/DbActivityChallenge/blob/master/images/highFidLaunch.PNG)
+![](https://github.com/nleinone/DbActivityChallenge/blob/master/images/highFidelityLobby.PNG)
+![](https://github.com/nleinone/DbActivityChallenge/blob/master/images/highFidelityStats.PNG)
